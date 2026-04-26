@@ -5,7 +5,7 @@ Created on Mon Aug 18 22:14:14 2025
 
 @author: ogurcan
 """
-from etdrk4cp import etdrk4cp as etd
+from .etdrk4cp import etdrk4cp as etd
 import numpy as np
 get = lambda x : x.get() if ('cupy' in str(type(x))) else x
 dot = lambda x,y : np.einsum('ijk,ki->ji',x,y,optimize=True)
